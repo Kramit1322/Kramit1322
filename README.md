@@ -1,42 +1,21 @@
-# 👋 Hi, I'm Kramit
+# ![Kramit Mhatre | Chemistry, code and hardware](.github/media/header.png)
 
-🚀 **Builder | Technology Enthusiast | AI & Automation Explorer**
+I’m Kramit, a chemist who builds software and experiments with hardware. I like making small tools for everyday questions, from listening to a PDF on a phone to understanding the fees on a merchant payment.
 
-I enjoy building practical digital tools and experimenting with **AI, automation, cybersecurity, web applications, and hardware projects**.
+[Open Pagewave](https://kramit1322.github.io/pagewave/) · [Try PayRate](https://payrate.lovable.app/) · [Explore CardPilot India](https://cardpilotindia.lovable.app/)
 
-## 🚀 Featured Projects
+## Projects
 
-| Project | What it does | Live app |
-| --- | --- | --- |
-| [PayRate](https://github.com/Kramit1322/payrate) | UPI charges and MDR calculator | [Open PayRate](https://payrate.lovable.app/) |
-| [CardPilot India](https://github.com/Kramit1322/cardpilot-india) | Credit card discovery and recommendations | [Open CardPilot India](https://cardpilotindia.lovable.app/) |
-| [CyberSavdhan](https://github.com/Kramit1322/cybersavdhan) | Cybersecurity awareness project | |
-| [Pagewave](https://github.com/Kramit1322/pagewave) | Turns selected PDF pages into audio in your browser | [Open Pagewave](https://kramit1322.github.io/pagewave/) |
+| Project | What you can do |
+| --- | --- |
+| [Pagewave](https://github.com/Kramit1322/pagewave) | Listen to selected PDF pages in English, Hindi, or Marathi. The audio is generated on your device. |
+| [PayRate](https://github.com/Kramit1322/payrate) | Explore how a payment amount, transaction type, and merchant category affect a UPI charge estimate. |
+| [CardPilot India](https://github.com/Kramit1322/cardpilot-india) | Discover Indian credit cards based on your requirements. |
+| [CyberSavdhan](https://github.com/Kramit1322/cybersavdhan) | Explore my work on making cybersecurity awareness easier to understand. |
+| [Kramit ka mind](https://github.com/Kramit1322/Kramit_ka_mind) | Browse the notebook where I’m organizing project ideas and experiments. |
 
-## 🧪 Current Experiments
+## What I’m exploring
 
-- 🤖 AI Agents & AI tools
-- ⚙️ Automation
-- 🔐 Cybersecurity
-- 🍓 Raspberry Pi projects
-- 🌐 Web applications
-- 🧠 Local AI & LLM experiments
-- 🛠️ Developer tools
+I’m interested in AI agents, local language models, and automation that makes repetitive work easier. On the hardware side, I’m exploring Raspberry Pi projects. I use web apps and developer tools to build and test small versions of those ideas.
 
-## 💡 Project Ideas
-
-I maintain a collection of ideas and experiments that I want to turn into useful projects.
-
-## 🎯 My Approach
-
-> Build → Test → Learn → Improve
-
-I believe the best way to learn technology is by building real projects.
-
----
-
-### 📫 Connect
-
-🌐 **GitHub:** https://github.com/Kramit1322
-
-⭐ Thanks for visiting my profile!
+[View all repositories](https://github.com/Kramit1322?tab=repositories)
