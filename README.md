@@ -6,24 +6,12 @@ I enjoy building practical digital tools and experimenting with **AI, automation
 
 ## 🚀 Featured Projects
 
-### 💳 PayRate
-**UPI Charges & MDR Calculator**
-
-A simple tool to calculate UPI merchant charges and understand MDR.
-
-🌐 https://payrate.lovable.app/
-
-### 💳 CardPilot India
-**Credit Card Discovery & Recommendation Platform**
-
-A platform designed to help users find credit cards based on their requirements.
-
-🌐 https://cardpilotindia.lovable.app/
-
-### 🛡️ CyberSavdhan
-**Cybersecurity Awareness Project**
-
-Creating simple cybersecurity awareness content and resources.
+| Project | What it does | Live app |
+| --- | --- | --- |
+| [PayRate](https://github.com/Kramit1322/payrate) | UPI charges and MDR calculator | [Open PayRate](https://payrate.lovable.app/) |
+| [CardPilot India](https://github.com/Kramit1322/cardpilot-india) | Credit card discovery and recommendations | [Open CardPilot India](https://cardpilotindia.lovable.app/) |
+| [CyberSavdhan](https://github.com/Kramit1322/cybersavdhan) | Cybersecurity awareness project | |
+| [Pagewave](https://github.com/Kramit1322/pagewave) | Turns selected PDF pages into audio in your browser | [Open Pagewave](https://kramit1322.github.io/pagewave/) |
 
 ## 🧪 Current Experiments
 
